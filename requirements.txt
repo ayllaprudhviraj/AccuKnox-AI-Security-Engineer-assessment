@@ -1,0 +1,6 @@
+# Dependencies for AccuKnox Technical Assessment Submission
+# Python 3.12+ compatible
+
+requests>=2.31.0
+pandas>=2.0.0
+matplotlib>=3.8.0
